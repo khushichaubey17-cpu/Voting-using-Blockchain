@@ -157,6 +157,8 @@ app.post("/api/vote/:id", async (c) => {
 });
 app.get("/api/config", (c) => c.json({ domains: DOMAINS }));
 
-serve({ fetch: app.fetch, port: 3000, hostname: "127.0.0.1" });
-console.log("API on http://127.0.0.1:3000");
-console.log(`Admins: ${ADMINS.join(", ")} | Domains: ${DOMAINS.join(", ")} | Login codes: ${mail ? "email" : "shown here"}`);
+serve({
+  fetch: app.fetch,
+  port: Number(process.env.PORT || 3000),
+  hostname: "0.0.0.0"
+});
