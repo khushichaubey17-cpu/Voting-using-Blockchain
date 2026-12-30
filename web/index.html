@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>College ballot</title>
+<style>
+:root{--bg:#eef1f6;--card:#fff;--ink:#14213d;--line:#c6cddc;--accent:#5b2a86;--on:#fff;color-scheme:light}
+:root[data-theme=dark]{--bg:#10131f;--card:#1a1f31;--ink:#e9ecf5;--line:#394260;--accent:#b794f4;--on:#1a0f2b;color-scheme:dark}
+*{box-sizing:border-box}
+body{font:16px/1.5 system-ui,sans-serif;background:var(--bg);color:var(--ink);max-width:46rem;margin:auto;padding:1rem}
+h1,h2{font-family:Georgia,serif;margin:.2rem 0}
+header,.row{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;justify-content:space-between}
+section{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1rem;margin:1rem 0}
+button,input,select,textarea{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:4px;padding:.5rem .8rem}
+input,textarea{width:100%;margin:.25rem 0}
+button{cursor:pointer}button.main{background:var(--accent);color:var(--on);border-color:var(--accent)}
+button:disabled{opacity:.45;cursor:not-allowed}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.note{position:sticky;top:0;background:var(--card);border-left:4px solid var(--accent);padding:.7rem 1rem;overflow-wrap:anywhere}
+.cand{border-top:1px solid var(--line);padding:.6rem 0}
+progress{width:100%;height:.6rem;accent-color:var(--accent)}
+.pair{display:flex;gap:.5rem;flex-wrap:wrap}.pair input{flex:1;min-width:12rem}.points{white-space:pre-line;overflow-wrap:anywhere}
+</style></head><body><div id="root"></div><script type="module" src="./main.tsx"></script></body></html>

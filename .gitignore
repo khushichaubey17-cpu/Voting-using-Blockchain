@@ -1,0 +1,6 @@
+node_modules
+.env
+artifacts
+cache
+server/data.json
+server/deployment.json
